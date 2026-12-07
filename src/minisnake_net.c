@@ -7,7 +7,7 @@ int		check_client_version(void) { return (0); }
 int		fetch_server_rules(t_data *d) { (void)d; return (0); }
 int		check_rules_sync(t_data *d) { (void)d; return (0); }
 int		start_session(t_data *d) { (void)d; return (0); }
-void	notify_server(t_data *d, const char *action, int fx, int fy) { (void)d; (void)action; (void)fx; (void)fy; return (0); }
+void	notify_server(t_data *d, const char *action, int fx, int fy) { (void)d; (void)action; (void)fx; (void)fy; }
 void	handle_leaderboard(t_data *d) { (void)d; }
 void	net_wait_all(void) {}
 
